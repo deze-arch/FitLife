@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "801968307645",
+    "project_id": "fitlife-dd340",
+    "storage_bucket": "fitlife-dd340.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801968307645:android:b39d32434fe20ce3cf26d4",
+        "android_client_info": {
+          "package_name": "com.dennis.fitlife"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5LEPIi0aOqZGSctIU8CU7llZPF1z68lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
